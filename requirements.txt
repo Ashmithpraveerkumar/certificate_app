@@ -1,0 +1,6 @@
+flask
+flask-login
+pandas
+pillow
+openpyxl
+gunicorn
